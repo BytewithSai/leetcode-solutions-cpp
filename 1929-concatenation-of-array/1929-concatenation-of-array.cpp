@@ -1,16 +1,12 @@
 class Solution {
 public:
     vector<int> getConcatenation(vector<int>& nums) {
-        vector<int> ans;
-        int i,j;
-        for(i=0;i<nums.size();i++){
-            ans.push_back(nums[i]);
+        vector<int> ans(nums.size()*2);
+        int n=nums.size();
+        for(int i=0;i<n;i++){
+            ans[i]=nums[i];
+            ans[i+n]=nums[i];
         }
-
-        for(j=0;j<nums.size();j++){
-            ans.push_back(nums[j]);
-        }
-
         return ans;
     }
 };
